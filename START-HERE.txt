@@ -1,0 +1,10 @@
+UNSLOP v4   /   Fix anything built with AI (UIs, decks, proposals, PDFs)
+
+1. Extract this folder. Open Type-Lab.html in a modern browser with JavaScript enabled. It runs 100% offline and sends zero data anywhere. Pick a preset, paste your real headline/slide title/invoice row, match apparent sizes, hide the names, and pick A, B, or C.
+2. Give your coding or writing agent UNSLOP-v4.md as project context, or place the unslop/ folder in a tool that accepts SKILL.md. Both files hold identical universal rules covering UIs, PowerPoint/slide decks, client proposals, landing pages, and PDF reports.
+3. For an existing UI, deck, or proposal, try this prompt:
+
+Read UNSLOP-v4.md. Preserve approved branding, verified facts, and working functionality. Identify the three most interchangeable AI-template parts of this [UI / slide deck / proposal / PDF] and rebuild the weakest one around the real decision. Compare the current font against two role-matched challengers using real hard lines (Il1 O0 8B rn m plus real prices and dates). Keep the original if it wins. Run the failure checks for this medium and report only checks you actually performed.
+
+4. For typography work alone, use Font-Playbook.md. Its watchlist flags defaults rather than detecting AI authorship.
+5. Research links, attribution, and scope notes live in Sources.md. Embedded font licences live inside Type-Lab.html.
