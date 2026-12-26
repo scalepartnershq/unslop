@@ -1,10 +1,11 @@
-UNSLOP v4   /   Fix anything built with AI (UIs, decks, proposals, PDFs)
+UNSLOP v5   /   Fix anything built or written with AI (UIs, decks, proposals, PDFs, text)
 
 1. Extract this folder. Open Type-Lab.html in a modern browser with JavaScript enabled. It runs 100% offline and sends zero data anywhere. Pick a preset, paste your real headline/slide title/invoice row, match apparent sizes, hide the names, and pick A, B, or C.
-2. Give your coding or writing agent UNSLOP-v4.md as project context, or place the unslop/ folder in a tool that accepts SKILL.md. Both files hold identical universal rules covering UIs, PowerPoint/slide decks, client proposals, landing pages, and PDF reports.
-3. For an existing UI, deck, or proposal, try this prompt:
+2. Give your coding or writing agent UNSLOP-v5.md as project context, or place the unslop/ folder in a tool that accepts SKILL.md. Both files hold identical universal rules covering UIs, PowerPoint/slide decks, client proposals, landing pages, PDF reports, AND text/writing.
+3. For emails, articles, landing-page copy, social posts, and proposal prose, read Writing-Unslop-Playbook.md. It includes the full 2022-2026 AI writing tells blacklist, side-by-side human rewrites, and the 60-second Ctrl+F kill list.
+4. For an existing UI, deck, proposal, or draft, paste this prompt:
 
-Read UNSLOP-v4.md. Preserve approved branding, verified facts, and working functionality. Identify the three most interchangeable AI-template parts of this [UI / slide deck / proposal / PDF] and rebuild the weakest one around the real decision. Compare the current font against two role-matched challengers using real hard lines (Il1 O0 8B rn m plus real prices and dates). Keep the original if it wins. Run the failure checks for this medium and report only checks you actually performed.
+Read UNSLOP-v5.md and Writing-Unslop-Playbook.md. Preserve approved branding, verified facts, and working functionality. Identify the three most interchangeable AI-template parts of this [UI / slide deck / proposal / PDF / draft] and rebuild the weakest one around the real decision. Strip all AI writing tells (em dashes, en dashes, negative parallelism, throat-clearing openers, Wave 1/Wave 2 buzzwords, bold-lead bullet spam, flat sentence lengths). Compare the current font against two role-matched challengers using real hard lines (Il1 O0 8B rn m plus real prices and dates). Keep the original if it wins. Run the failure checks for this medium and report only checks you actually performed.
 
-4. For typography work alone, use Font-Playbook.md. Its watchlist flags defaults rather than detecting AI authorship.
-5. Research links, attribution, and scope notes live in Sources.md. Embedded font licences live inside Type-Lab.html.
+5. For typography work alone, use Font-Playbook.md. Its watchlist flags defaults rather than detecting AI authorship.
+6. Research links, attribution, and scope notes live in Sources.md. Embedded font licences live inside Type-Lab.html.
