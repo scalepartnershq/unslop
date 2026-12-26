@@ -39,6 +39,14 @@ Choose one memorable detail rooted in the subject: a callback queue sorted by ov
 - Make single-destination rows generous real links; keep checkboxes and menus independently focusable.
 - Reuse shared tested components across screens for focus, loading, empty, and error states.
 - Test mobile reflow (360 px), always-visible scrollbars, and keyboard navigation (Tab, Escape, focus return).
+- **Anchor UI builds to one official design system, never vague adjectives.** Never prompt with "sleek", "modern", "clean", or "premium". Those words name a mood and leave the model to fill in its default look. Pick ONE primary official design system based on the product type. Inherit its design tokens, spacing scale (4px or 8px, never mixed), grid, typography scale, and contrast targets, then audit every screen against that single spec. If a brand system already exists, it stays the primary base. Never dump all six systems into one prompt without locking one primary base, because the model blends them back into generic SaaS styling.
+  - Six official reference systems by use case:
+    - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/): consumer apps, iOS/macOS, strong visual hierarchy and accessibility.
+    - [Google Material Design 3](https://m3.material.io/): responsive layouts and adaptive grids.
+    - [Microsoft Fluent 2](https://fluent2.microsoft.design/): 4px spacing scale and enterprise design tokens.
+    - [IBM Carbon Design System](https://www.carbondesignsystem.com/): structured spacing tokens and dense B2B grids.
+    - [Atlassian Design System](https://atlassian.design/): 8px scale, whitespace rhythm, clean SaaS workflows.
+    - [Ant Design](https://ant.design/): 24-column grids for data-heavy dashboards.
 
 ### PowerPoint and slide decks
 - One message per slide.
